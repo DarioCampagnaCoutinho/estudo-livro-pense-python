@@ -12,6 +12,7 @@ Exemplos e anotações do meu estudo do livro **Pense Python, 3ª edição**, de
 | [exemplo02.py](capitulo1/aulas/exemplo02.py) | Expressões e ordem das operações |
 | [exemplo03.py](capitulo1/aulas/exemplo03.py) | Funções aritméticas: `round` e `abs` |
 | [exemplo04.py](capitulo1/aulas/exemplo04.py) | Strings: aspas, concatenação e repetição |
+| [exemplo05.py](capitulo1/aulas/exemplo05.py) | Valores e tipos: `type` com `int`, `float`, `str` e `bool` |
 
 ## Como executar
 
